@@ -1,0 +1,5 @@
+Design notes:
+- Bigger ₹ and medium K in the brand mark.
+- Home recent highlights rotate automatically.
+- Academic journey uses custom local SVG visuals for IIT Mandi and IIT (ISM) Dhanbad.
+- Chess visual added because the earlier package lacked a local chess photo.

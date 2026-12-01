@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720">
+<defs><linearGradient id="sky2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e4eff7"/><stop offset="1" stop-color="#f8fbfd"/></linearGradient></defs>
+<rect width="1200" height="720" fill="url(#sky2)"/>
+<rect x="0" y="490" width="1200" height="230" fill="#cfe0c8"/>
+<rect x="120" y="250" width="320" height="250" fill="#d8c4a8"/><rect x="170" y="190" width="220" height="90" fill="#c56c54"/><rect x="520" y="210" width="280" height="290" fill="#d7dfe6"/><rect x="590" y="160" width="140" height="70" fill="#6b8cab"/><rect x="860" y="255" width="200" height="245" fill="#e4d4ba"/><rect x="905" y="205" width="110" height="70" fill="#ba7f59"/>
+<g fill="#4f6576"><rect x="165" y="320" width="30" height="120"/><rect x="240" y="320" width="30" height="120"/><rect x="315" y="320" width="30" height="120"/></g>
+<g fill="#a9bac8"><rect x="565" y="270" width="35" height="40"/><rect x="620" y="270" width="35" height="40"/><rect x="675" y="270" width="35" height="40"/><rect x="730" y="270" width="35" height="40"/></g>
+<text x="120" y="110" font-size="62" font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#15334a">Academic Journey</text>
+<text x="120" y="180" font-size="44" font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#8d4e38">IIT (ISM) Dhanbad</text>
+<text x="120" y="232" font-size="28" font-family="Arial, Helvetica, sans-serif" fill="#42606f">M.Tech · Power System Engineering · Electrical foundations</text>
+<text x="120" y="620" font-size="26" font-family="Arial, Helvetica, sans-serif" fill="#42606f">A century of engineering and mining education</text>
+</svg>

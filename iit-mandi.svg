@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d8eef8"/><stop offset="1" stop-color="#f4fbfe"/></linearGradient></defs>
+<rect width="1200" height="720" fill="url(#sky)"/>
+<path d="M0 300 120 220 230 280 350 170 510 270 680 150 840 250 980 170 1200 310V720H0Z" fill="#aac8ae"/>
+<path d="M0 350 120 270 240 330 380 210 530 320 690 205 840 325 980 240 1200 355V720H0Z" fill="#7ead7a"/>
+<rect x="170" y="390" width="160" height="120" rx="6" fill="#eaeef2"/><rect x="340" y="360" width="210" height="155" rx="6" fill="#dfe7ee"/><rect x="570" y="385" width="180" height="130" rx="6" fill="#ecf0f4"/><rect x="775" y="345" width="240" height="175" rx="6" fill="#dce6ec"/>
+<rect x="815" y="385" width="90" height="90" rx="45" fill="#f7fafc" stroke="#c8d5de" stroke-width="14"/>
+<path d="M130 520H1060" stroke="#819ea3" stroke-width="8"/>
+<text x="120" y="110" font-size="62" font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#15334a">Academic Journey</text>
+<text x="120" y="180" font-size="44" font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#1d6b74">IIT Mandi</text>
+<text x="120" y="232" font-size="28" font-family="Arial, Helvetica, sans-serif" fill="#42606f">PhD · CAIR · Robotics, AI, Control and Sustainable Systems</text>
+<text x="120" y="630" font-size="26" font-family="Arial, Helvetica, sans-serif" fill="#42606f">Kamand campus in the Himalayas</text>
+</svg>
