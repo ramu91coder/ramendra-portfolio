@@ -44,3 +44,6 @@ body{background:#f5f8fa}.hero{background:#f0f6f9}.hero:before{display:none}.card
 
 /* Concept illustration and actual campus reference */
 .awcr-card img,.awcr-feature img{object-fit:contain;background:#f1f7fa}.concept-caption{font-size:11px;color:var(--muted);line-height:1.35}.awcr-summary{display:grid;gap:12px}.awcr-feature figure{padding:10px}.awcr-feature figcaption{font-size:13px;color:var(--muted);padding:8px 4px 2px}.bcrec-campus{margin:22px 0;max-width:760px;padding:12px}.bcrec-campus img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px}.bcrec-campus figcaption{padding:10px 4px 0}.bcrec-campus small{color:var(--muted)}
+
+/* Performance: stable, lightweight thumbnail placeholders and cheaper sticky navigation */
+nav{background:#f5f8fa;backdrop-filter:none;-webkit-backdrop-filter:none}.photo-thumb{position:relative;aspect-ratio:1/1;background:#24465d;min-height:0}.photo-thumb:not(.thumb-ready)::after{content:attr(data-number);position:absolute;inset:0;display:grid;place-items:center;color:#dcebf0;font-size:12px;font-weight:650;pointer-events:none}.photo-thumb:not(.thumb-ready) img{visibility:hidden}.photo-thumb img{height:100%;object-fit:cover}.photo-thumb.thumb-ready{background:transparent}.photo-open{aspect-ratio:4/3}.photo-open img:not([src]){visibility:hidden}
